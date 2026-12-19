@@ -90,40 +90,38 @@ header p {
     max-width: 550px;
 }
 
+/* Gift Boxes */
 .treasure-box {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 100%;
     height: 115px;
-    background: linear-gradient(145deg, #ef4444, #991b1b);
-    border: 3px solid #facc15;
-    border-radius: 15px;
-    color: white;
-    font-size: 55px;
+    background: transparent;
+    border: 2px solid #facc15;
+    border-radius: 18px;
+    font-size: 65px;
     cursor: pointer;
-    box-shadow: 0 7px 0 #7f1d1d,
-                0 10px 20px rgba(0,0,0,0.3);
+    box-shadow: 0 4px 12px rgba(250, 204, 21, 0.15);
     transition: all 0.3s ease;
 }
 
 .treasure-box:hover:not(:disabled) {
-    transform: translateY(-8px) scale(1.06);
-    background: linear-gradient(145deg, #f87171, #dc2626);
-    box-shadow: 0 10px 0 #7f1d1d,
-                0 15px 25px rgba(250,204,21,0.3);
+    transform: translateY(-6px) scale(1.05);
+    border-color: #f59e0b;
+    box-shadow: 0 5px 18px rgba(250, 204, 21, 0.4);
+    background: transparent;
 }
 
 .treasure-box:disabled {
-    cursor: not-allowed;
+    cursor: default;
 }
 
 .treasure-box.opened {
-    background: linear-gradient(145deg, #fef3c7, #fde68a);
-    color: #1e293b;
-    border: 3px solid #facc15;
+    background: transparent;
+    border: 2px solid #facc15;
     box-shadow: none;
-    transform: scale(0.96);
+    transform: scale(1.05);
 }
 
 #restartBtn {
@@ -164,7 +162,7 @@ footer {
     font-size: 13px;
 }
 
-/* Points popup animation */
+/* Points Popup Animation */
 .points-popup {
     position: fixed;
     top: 50%;
@@ -184,16 +182,74 @@ footer {
         opacity: 0;
         transform: translate(-50%, 0) scale(0.5);
     }
+
     20% {
         opacity: 1;
         transform: translate(-50%, -30px) scale(1.3);
     }
+
     100% {
         opacity: 0;
         transform: translate(-50%, -220px) scale(1);
     }
 }
 
+/* Start Screen */
+.start-screen {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.start-screen h1 {
+    color: #312e81;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.start-screen p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.start-icon {
+    font-size: 100px;
+    margin: 30px 0;
+    animation: giftBounce 2s infinite;
+}
+
+.play-btn {
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: white;
+    border: none;
+    padding: 16px 45px;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(79,70,229,0.4);
+    transition: 0.3s;
+}
+
+.play-btn:hover {
+    transform: scale(1.08);
+}
+
+.game-tagline {
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+@keyframes giftBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Mobile Responsive */
 @media (max-width: 600px) {
     .game-container {
         padding: 15px;
@@ -213,6 +269,14 @@ footer {
 
     .treasure-box {
         height: 90px;
-        font-size: 34px;
+        font-size: 45px;
+    }
+
+    .start-screen h1 {
+        font-size: 25px;
+    }
+
+    .start-icon {
+        font-size: 80px;
     }
 }
