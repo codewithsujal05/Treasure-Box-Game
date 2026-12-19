@@ -235,4 +235,9 @@ function restartGame() {
     showLeaderboard();
 }
 
-restartGame();
+document.getElementById("playBtn").addEventListener("click", function() {
+    document.getElementById("startScreen").style.display = "none";
+    document.getElementById("gameScreen").style.display = "block";
+
+    restartGame();
+});
