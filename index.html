@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treasure Box Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>💎 Treasure Box Game 💎</h1>
+            <p>Find the treasure and win exciting rewards!</p>
+        </header>
+
+        <div class="game-info">
+
+            <div class="info-card">
+                <h3>Score</h3>
+                <span id="score">0</span>
+            </div>
+
+            <div class="info-card">
+                <h3>Chances</h3>
+                <span id="chances">3</span>
+            </div>
+
+            <div class="info-card">
+                <h3>Treasures</h3>
+                <span id="treasures">0/3</span>
+            </div>
+
+        </div>
+
+        <div class="message" id="message">
+            Select a box to start playing!
+        </div>
+
+        <div class="box-container" id="boxContainer"></div>
+
+        <button id="restartBtn" onclick="restartGame()">
+            🔄 Restart Game
+        </button>
+
+        <section class="leaderboard">
+            <h2>🏆 Leaderboard</h2>
+            <div id="leaderboardList">
+                No scores yet!
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Treasure Box Game | Play & Win!</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
